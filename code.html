@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ory Digital | Nâng Tầm Hiện Diện Kỹ Thuật Số</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#39637f",
+                    "on-background": "#131b2e",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb86c",
+                    "on-secondary-fixed-variant": "#1f4b66",
+                    "on-tertiary-container": "#5d3600",
+                    "tertiary-container": "#f29513",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001e2f",
+                    "inverse-primary": "#89ceff",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#eef0ff",
+                    "secondary-container": "#b3dcfd",
+                    "primary-container": "#12b5ff",
+                    "on-secondary-fixed": "#001e2f",
+                    "secondary-fixed-dim": "#a2ccec",
+                    "surface-container-low": "#f2f3ff",
+                    "on-tertiary-fixed": "#2c1700",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#006590",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#3e4851",
+                    "secondary-fixed": "#c9e6ff",
+                    "primary-fixed": "#c9e6ff",
+                    "on-tertiary-fixed-variant": "#683c00",
+                    "surface-dim": "#d2d9f4",
+                    "background": "#faf8ff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#dae2fd",
+                    "on-surface": "#131b2e",
+                    "primary-fixed-dim": "#89ceff",
+                    "on-primary": "#ffffff",
+                    "primary": "#006590",
+                    "outline-variant": "#bdc8d2",
+                    "on-primary-container": "#004363",
+                    "on-secondary-container": "#38627e",
+                    "tertiary-fixed": "#ffdcbc",
+                    "surface-container-high": "#e2e7ff",
+                    "surface-bright": "#faf8ff",
+                    "tertiary": "#895100",
+                    "on-primary-fixed-variant": "#004c6e",
+                    "surface": "#faf8ff",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#6e7882",
+                    "surface-variant": "#dae2fd",
+                    "surface-container": "#eaedff",
+                    "inverse-surface": "#283044"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .glass-nav { background: rgba(250, 248, 255, 0.8); backdrop-filter: blur(24px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-4 inset-x-0 mx-auto w-[95%] max-w-7xl rounded-2xl glass-nav flex justify-between items-center px-8 py-4 z-50 shadow-[20px_40px_40px_rgba(19,27,46,0.06)]">
+<div class="flex items-center gap-2">
+<img alt="Ory Digital Logo" class="h-8" data-alt="modern minimalist tech logo for Ory Digital featuring geometric shapes in professional blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3MR_3E0851yF2hoEiYQmAgPdcPLcq_HNG2fszn1UuYRTEY9zG4fuJ7x5_W9qIxFSsj4JmcUHHxAC3GR0eyB9AHh1Dydz6bpbDK3XbWoZle8O2YRWTs5gV6lBxTMlAH4yoys3RzQpfkr1OvmjU1oe0jQtS5xGDkn94qEVD_ncfsmaIkeXwTKk3evkoZ8fXkT3HBztTZbHkxKG3lSqXRI4NOd_GEdRnv25kTT_oi20dmaT9ttjhLTNLGz2vD2OPMQKEe-mLOfhnTHU"/>
+<span class="text-2xl font-bold tracking-tighter text-on-surface">Ory Digital</span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary-container font-semibold border-b-2 border-primary-container pb-1 transition-all" href="#">Giới thiệu</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-all" href="#">Dịch vụ</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-all" href="#">Quy trình</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-all" href="#">Dự án</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-all" href="#">Đánh giá</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-semibold hover:opacity-90 active:scale-95 transition-all">
+            Liên hệ
+        </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-24 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 w-full grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full mb-6">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Kiến tạo tương lai số</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-on-surface leading-[1.1] mb-8">
+                    Nâng Tầm Hiện Diện <span class="text-primary-container">Kỹ Thuật Số</span> Của Bạn
+                </h1>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-10 max-w-xl">
+                    Chúng tôi thiết kế và phát triển website hiện đại, tối ưu cho cá nhân và doanh nghiệp, biến ý tưởng của bạn thành trải nghiệm trực tuyến đẳng cấp.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold shadow-lg shadow-primary-container/20 hover:scale-[1.02] active:scale-95 transition-all">
+                        Bắt đầu dự án
+                    </button>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-xl font-bold hover:bg-surface-container-highest transition-all">
+                        Xem dự án
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden shadow-2xl rotate-2">
+<img class="w-full h-auto" data-alt="ultra-modern minimalist dashboard user interface displayed on a sleek laptop screen with clean typography and blue accent colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC50NBB-4p7u9E_yHGugY8t1S6lCtMtipR8NAOsAZB2zYPC7fMbu4po3N9PjOF120urMsQxI-JVbniOrLugA0-wzZIjeSQ1rFnh3Mu7x_HzuinnrR2dDWsewdOjQsn7QsJE56kWlez5hjeZb_2LuW0bOX25TKqw-LCk8Xkm7mKsr9Jtb_NpW-_Vv1vD2GpQmj7vAQR08pGoRtcJcxWvQs9qW-3WpApr2KOb3x8czpdWztw_0Td3LvT97t6ctW24CmAITUa35sRQGrU"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-6 rounded-2xl shadow-xl max-w-[240px] -rotate-3 border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-3">
+<span class="material-symbols-outlined text-primary-container bg-primary-container/10 p-2 rounded-lg">insights</span>
+<div class="text-xs font-bold text-on-surface-variant">Tăng trưởng 150%</div>
+</div>
+<div class="h-2 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[80%] bg-primary-container"></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- About Section: The Philosophy -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid lg:grid-cols-2 gap-20 items-center">
+<div class="relative aspect-square">
+<img class="w-full h-full object-cover rounded-[3rem]" data-alt="minimalist architectural detail with clean lines and soft shadows representing simplicity and precision in design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiTXoTnl3g1FFOZQXgYr6gey3TdUX5rjW9pqaJyLDntunRawzzSO-3qpgn4tHLxgNZLc43a7Vk-N9PulR2IBdvX0L675Biw-grCdzEGR4Mhn9fnbAH7t-AQSdxPpf3NBLqNp_M9Srb-VEYXIFF7bbGnVBn9DJt2nlV4Qr_CPCyJcHi1v-PioW0autqF2eMIwHTM-nMk9ZeFlDFHeaySaOX7BMMthFXiUXAUoVlel3-nnKG8uR9_a4Bw2i4BiKaev7V69SmXikz9ng"/>
+<div class="absolute inset-0 rounded-[3rem] bg-gradient-to-t from-on-background/20 to-transparent"></div>
+</div>
+<div>
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Triết lý thiết kế</h2>
+<h3 class="text-4xl font-extrabold text-on-surface mb-8 leading-tight">"Sự đơn giản là tinh tế cuối cùng"</h3>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>
+                            Tại Ory Digital, chúng tôi không chỉ tạo ra những trang web; chúng tôi xây dựng những tác phẩm nghệ thuật số có khả năng vận hành mạnh mẽ. Chúng tôi tin rằng một giao diện sạch sẽ và trực quan là chìa khóa để thu hút lòng tin của khách hàng.
+                        </p>
+<p>
+                            Loại bỏ những chi tiết rườm rà, tập trung vào trải nghiệm cốt lõi và tối ưu hóa từng dòng code. Đó là cách chúng tôi giúp thương hiệu của bạn tỏa sáng giữa không gian số đầy ồn ào.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section: Bento Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Dịch vụ</h2>
+<h3 class="text-4xl font-extrabold text-on-surface">Giải Pháp Toàn Diện</h3>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<!-- Large card -->
+<div class="md:col-span-2 bg-surface-container-lowest p-10 rounded-3xl group hover:shadow-xl transition-all duration-500">
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6">web</span>
+<h4 class="text-2xl font-bold mb-4">Website Design &amp; UX/UI</h4>
+<p class="text-on-surface-variant leading-relaxed">Thiết kế giao diện hiện đại, tối giản nhưng đầy ấn tượng. Chúng tôi tập trung vào hành trình người dùng để tăng tỉ lệ chuyển đổi cao nhất.</p>
+</div>
+<div class="flex-1 w-full h-48 bg-surface-container-low rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="professional wireframe and high-fidelity UI design layouts for a mobile and desktop application" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoLGRXWoQ9EdfAQ0zA9moGkm0ceLIaXHFDU82q534IQAU6tVHoiiJKBeeMCefUT5qmuIkdPs63Zg4nWwehzqTjbrkPmIZHBp9FborRm0KI451KZ2p-TWrvVx-ByJG-0bwfF6PELy_3F3hAitACKhr2gDlsV4fYPrcpk6AonVeQRMBYRtzpAw5a5-DCP4oCnpsfyvrUQNFJwOCTLPxvuteFWQp7QoX5CW4myYuGMReLx5Ni1LkTmEeVkW_NlTSntzCMtLSZ9RnsGc0"/>
+</div>
+</div>
+</div>
+<!-- Small card -->
+<div class="bg-primary-container p-10 rounded-3xl text-on-primary-container flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl">code</span>
+<div>
+<h4 class="text-2xl font-bold mb-4">Website Development</h4>
+<p class="opacity-90">Xây dựng nền tảng vững chắc với các công nghệ mới nhất như React, Next.js và tối ưu hóa hiệu suất tối đa.</p>
+</div>
+</div>
+<!-- Row of 3 -->
+<div class="bg-surface-container-low p-8 rounded-3xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-3xl text-primary-container mb-6">rocket_launch</span>
+<h4 class="text-xl font-bold mb-2">Landing Pages</h4>
+<p class="text-on-surface-variant text-sm">Trang đích tập trung mục tiêu, tối ưu cho các chiến dịch marketing và quảng cáo sản phẩm.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-3xl text-primary-container mb-6">speed</span>
+<h4 class="text-xl font-bold mb-2">Website Optimization</h4>
+<p class="text-on-surface-variant text-sm">Tăng tốc độ tải trang, tối ưu SEO on-page giúp website leo hạng trên công cụ tìm kiếm.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-3xl text-primary-container mb-6">support_agent</span>
+<h4 class="text-xl font-bold mb-2">Maintenance &amp; Support</h4>
+<p class="text-on-surface-variant text-sm">Bảo trì định kỳ, cập nhật bảo mật và hỗ trợ kỹ thuật 24/7 cho doanh nghiệp.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Làm việc cùng chúng tôi</h2>
+<h3 class="text-4xl font-extrabold text-on-surface">Quy Trình Của Chúng Tôi</h3>
+</div>
+<div class="relative flex flex-col md:flex-row justify-between gap-12">
+<!-- Process Line (desktop only) -->
+<div class="absolute top-12 left-0 w-full h-[1px] bg-outline-variant/30 hidden md:block"></div>
+<div class="relative z-10 flex-1 text-center">
+<div class="w-16 h-16 bg-surface-container-low text-primary-container rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-surface-container-lowest font-bold text-xl">01</div>
+<h5 class="font-bold mb-3">Khám phá</h5>
+<p class="text-sm text-on-surface-variant">Lắng nghe nhu cầu, nghiên cứu thị trường và xác định mục tiêu dự án.</p>
+</div>
+<div class="relative z-10 flex-1 text-center">
+<div class="w-16 h-16 bg-surface-container-low text-primary-container rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-surface-container-lowest font-bold text-xl">02</div>
+<h5 class="font-bold mb-3">Thiết kế</h5>
+<p class="text-sm text-on-surface-variant">Kiến tạo cấu trúc và giao diện người dùng dựa trên bản sắc thương hiệu.</p>
+</div>
+<div class="relative z-10 flex-1 text-center">
+<div class="w-16 h-16 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-surface-container-lowest font-bold text-xl">03</div>
+<h5 class="font-bold mb-3">Phát triển</h5>
+<p class="text-sm text-on-surface-variant">Lập trình chức năng, tích hợp hệ thống và tối ưu hóa mã nguồn.</p>
+</div>
+<div class="relative z-10 flex-1 text-center">
+<div class="w-16 h-16 bg-surface-container-low text-primary-container rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-surface-container-lowest font-bold text-xl">04</div>
+<h5 class="font-bold mb-3">Triển khai</h5>
+<p class="text-sm text-on-surface-variant">Kiểm thử kỹ lưỡng và đưa sản phẩm lên môi trường thực tế.</p>
+</div>
+<div class="relative z-10 flex-1 text-center">
+<div class="w-16 h-16 bg-surface-container-low text-primary-container rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-surface-container-lowest font-bold text-xl">05</div>
+<h5 class="font-bold mb-3">Hỗ trợ</h5>
+<p class="text-sm text-on-surface-variant">Theo dõi hiệu suất và hỗ trợ kỹ thuật lâu dài cho dự án.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Sản phẩm</h2>
+<h3 class="text-4xl font-extrabold text-on-surface">Dự án tiêu biểu</h3>
+</div>
+<button class="text-primary font-bold inline-flex items-center gap-2 group">
+                    Tất cả dự án <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="group cursor-pointer">
+<div class="relative aspect-[16/10] overflow-hidden rounded-3xl mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="sleek financial technology app interface with clean charts and minimalist dashboard design in dark mode blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVJPzmaXXmsoE0NnidKCC2OLH8bDLTtxB5V4DEHImGlr4HyTefg1dKg2gU4Cdm3yvwL-GEF7gk6gpmZE0FdcGpuFVpHdtBb9Tt0wYDYzofgwl-pW5Aw3li86JzTDKUqetGCWtglYewK1b-lIFPaUy80pprsjdmqiS7yNlFlKoN4V5Llagf_Bc-xddCLYp2Uvu63s06619L9fetaBc5OxDpfeJkTt7Czkw4TcNJ8P3VoISJfiVHE-Migj6mfkPL7Wd7I2zTEETgTS0"/>
+<div class="absolute inset-0 bg-on-background/10 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-xs font-bold text-primary-container uppercase tracking-widest mb-2 block">Fintech</span>
+<h4 class="text-2xl font-bold">Tái định nghĩa Fintech</h4>
+</div>
+<span class="material-symbols-outlined text-outline">north_east</span>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative aspect-[16/10] overflow-hidden rounded-3xl mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="elegant high-end e-commerce website showing luxury lifestyle products with clean typography and plenty of white space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaeQ8hqtvVkQCARqFvxr7iYs0jsiVwajDxYjXWnXgR505NAxabs2wbUa_NoJ8bId0tUhNQq3o6a47-nUhxrfUkVl79sOrMFEecihI2lmY6vEncXRlbTK1AyeZXBl5tRqge7gc5ICoeB8ao5NEWSKBnFySCp4zt0WFUkuQY9y5TWq3iAkmxq_S1dI13SzRJov4T7kvqnmgZM_gFIqwK1hfy8QcB7ymWwZxxf6HDD1zupU4-potv5nNkevK_WPcXbJ_yGhoVZD3lsZo"/>
+<div class="absolute inset-0 bg-on-background/10 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="text-xs font-bold text-primary-container uppercase tracking-widest mb-2 block">E-commerce</span>
+<h4 class="text-2xl font-bold">E-commerce Evolution</h4>
+</div>
+<span class="material-symbols-outlined text-outline">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Tại sao là chúng tôi?</h2>
+<h3 class="text-4xl font-extrabold text-on-surface mb-12">Điều Gì Làm Nên Khác Biệt?</h3>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div>
+<h5 class="text-xl font-bold mb-2">Tỉ mỉ đến từng pixel</h5>
+<p class="text-on-surface-variant">Chúng tôi tin rằng sự hoàn hảo nằm ở chi tiết. Từng khoảng cách, màu sắc đều được tính toán kỹ lưỡng.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<h5 class="text-xl font-bold mb-2">Tối ưu chuyển đổi</h5>
+<p class="text-on-surface-variant">Website không chỉ đẹp mà còn phải bán được hàng. Chúng tôi thiết kế để dẫn dắt người dùng thực hiện hành động.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined">layers</span>
+</div>
+<div>
+<h5 class="text-xl font-bold mb-2">Kiến trúc mở rộng</h5>
+<p class="text-on-surface-variant">Mã nguồn được tổ chức khoa học, dễ dàng nâng cấp và mở rộng khi doanh nghiệp phát triển.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 text-primary-container opacity-10">
+<span class="material-symbols-outlined text-[120px]">verified</span>
+</div>
+<div class="relative z-10">
+<h4 class="text-3xl font-bold mb-6">Cam kết chất lượng</h4>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-medium">100% Responsive trên mọi thiết bị</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-medium">Điểm Google PageSpeed trên 90</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-medium">Bảo mật đa lớp tiêu chuẩn</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-medium">Hỗ trợ trọn đời dự án</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-label text-primary-container font-bold tracking-[0.2em] uppercase mb-4">Khách hàng nói gì?</h2>
+<h3 class="text-4xl font-extrabold text-on-surface">Đánh Giá Thực Tế</h3>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-8 rounded-3xl relative">
+<span class="text-6xl text-primary-container/20 absolute top-4 right-8 font-serif leading-none">“</span>
+<p class="text-on-surface-variant italic mb-8 relative z-10 leading-relaxed">
+                        "Ory Digital đã thay đổi hoàn toàn cách khách hàng nhìn nhận về thương hiệu của chúng tôi qua website mới. Sự chuyên nghiệp và tinh tế trong thiết kế là điều tôi ấn tượng nhất."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a professional young asian business woman in creative industry smiling confidently" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDyxSYuXxJtEJbvs3oEljtcNc5ouo1sY-BfADxnpOuM48-epwNJ8K6nmoGGEaOKQLPwvleQv-kBA3xrh2sMuy3SZ2xdAj5pBFPqmEoo6UB6h47-iJf-IsdrlW_nstkLHoq0IRyLREoJOtteQ_9A1TvJzjgN-BSEIBpwiKpZrZrRF9a-Y3LCatNOWYmZ-zrBNsTtRf9UVmIf2-h7h4Tp74S08Fn1fax6TLFATwoRwMnfZVXePE-U4Kp4-TbH-yq76Jzi1SSJQvSDns"/>
+</div>
+<div>
+<div class="font-bold">Lan Anh</div>
+<div class="text-xs text-on-surface-variant">CEO, Creative Studio</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl relative">
+<span class="text-6xl text-primary-container/20 absolute top-4 right-8 font-serif leading-none">“</span>
+<p class="text-on-surface-variant italic mb-8 relative z-10 leading-relaxed">
+                        "Quy trình làm việc cực kỳ khoa học và minh bạch. Website load rất nhanh và tỷ lệ chuyển đổi đơn hàng tăng rõ rệt sau khi nâng cấp. Rất đáng đồng tiền bát gạo."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a focused professional asian male technology entrepreneur in office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrFQ2RX2IxOii-F80RIIUbm_wVEjPpmybiHQYZDjZk5CmbQLMoSnWCiuUkAe1cnmMxyxHU8K1YjSZEse5vERom8IelrhEBp9l0bsWxe-x_seldgY_4sWicf63sH0ruMkRxjFV15lJUlX07-N16WPp5puZefD3csx0NgooeCwuhWT8P7nbfW3td3TjHE5v09GbnEe6tEKjJgKjzWc1JzHDAdSz1hix6EsqWQsMF_UnruXgrBrBfjm3HdKIb76EeMpCfhX-Osi337tw"/>
+</div>
+<div>
+<div class="font-bold">Minh Đức</div>
+<div class="text-xs text-on-surface-variant">Founder, TechHub VN</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl relative">
+<span class="text-6xl text-primary-container/20 absolute top-4 right-8 font-serif leading-none">“</span>
+<p class="text-on-surface-variant italic mb-8 relative z-10 leading-relaxed">
+                        "Đội ngũ hỗ trợ cực kỳ nhiệt tình, kể cả sau khi dự án đã bàn giao. Sự tỉ mỉ trong từng chi tiết giao diện khiến chúng tôi rất hài lòng."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a smiling mature asian business executive in professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsR19X7gT9sTi5E55zRYZBP_nTEG9m6yutSZ13OrVJcSsXsgUoUbp3GJHrNiM2e2b7nN-o0Gxv6EFgxYgzcrIU284VLmUNK5etnMY4dv0X70IfdXhB49zebHOVeWO8uaJi-HP_gDNN0Gz-QWQqeoG6OMpS6K0Kz_pAx1w8BiLviyNy8lAh7xnlMYHm2MOtT6O_iSkmX_M3miTynKkg-6RAusNpCXLj5G1xUWKe6CYho7R6gQiDvxZhvdXLowPWVGcte-1-1rAzy_M"/>
+</div>
+<div>
+<div class="font-bold">Quang Huy</div>
+<div class="text-xs text-on-surface-variant">Marketing Director, LuxStay</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-primary-container rounded-[3rem] p-12 md:p-20 overflow-hidden relative shadow-2xl">
+<!-- Abstract patterns -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-on-primary-container/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-80 h-80 bg-on-primary-container/10 rounded-full blur-3xl"></div>
+<div class="grid lg:grid-cols-2 gap-16 items-center relative z-10">
+<div>
+<h2 class="text-4xl md:text-5xl font-extrabold text-on-primary-container mb-6 leading-tight">
+                            Sẵn sàng khởi động dự án tiếp theo?
+                        </h2>
+<p class="text-lg text-on-primary-container/80 mb-10">
+                            Đừng để website cũ cản trở sự phát triển của bạn. Liên hệ ngay để nhận tư vấn miễn phí từ các chuyên gia tại Ory Digital.
+                        </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-on-primary-container font-semibold">
+<span class="material-symbols-outlined">mail</span> contact@orydigital.vn
+                            </div>
+<div class="flex items-center gap-4 text-on-primary-container font-semibold">
+<span class="material-symbols-outlined">call</span> +84 900 123 456
+                            </div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 md:p-10 rounded-3xl shadow-xl">
+<form class="space-y-6">
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-sm font-bold text-on-surface mb-2">Họ và tên</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary-container/40 p-4 transition-all" placeholder="Nguyễn Văn A" type="text"/>
+</div>
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-sm font-bold text-on-surface mb-2">Email</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary-container/40 p-4 transition-all" placeholder="email@gmail.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface mb-2">Lời nhắn</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary-container/40 p-4 transition-all" placeholder="Chia sẻ ý tưởng của bạn..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-xl font-bold hover:scale-[1.01] active:scale-95 transition-all shadow-lg shadow-primary-container/20">
+                                Gửi lời nhắn
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface py-16 border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 pb-12 border-b border-outline-variant/10">
+<div class="max-w-xs">
+<div class="flex items-center gap-2 mb-6">
+<img alt="Ory Digital Logo" class="h-6" data-alt="small version of Ory Digital tech logo for footer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmwec43AEUx0ryCzhbXM_-lsNQ13BHf0uXCpL486u-EvmWXTTGdpPwnlRyv3ykVNk0kmIT-8EkB6fYw87eA02Mwld_loZTLqEuVn7bqiTgy6gCpPw12PRUf3HnH-Hi9Iq0BQirupzRPqs2JA1SUl_Yxh6Vp1Fz8wHUtkz3oQFgxo84680ZQnaiTIaZG9lZZGKBIpeN8JQcGetr-r3iIdFvn65EjXtEYix3sqzm9b_RiWXc0U2N8S4iccMikn9pmyMzY5QLInmmsPw"/>
+<span class="text-xl font-bold text-on-surface">Ory Digital</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-6">
+                        Kiến tạo những trải nghiệm số đẳng cấp, tối ưu hóa sự hiện diện trực tuyến của bạn thông qua thiết kế tinh tế và công nghệ hiện đại.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-12 lg:gap-24">
+<div>
+<h6 class="font-bold mb-6">Khám phá</h6>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary-container transition-colors" href="#">Về chúng tôi</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Dịch vụ</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Dự án</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Blog kiến thức</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-bold mb-6">Kết nối</h6>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary-container transition-colors" href="#">Facebook</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">LinkedIn</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Instagram</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Twitter</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 gap-4">
+<p class="text-sm text-on-surface-variant italic">Ory Digital - Đẳng cấp số</p>
+<p class="text-sm text-on-surface-variant">© 2024 Ory Digital. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
